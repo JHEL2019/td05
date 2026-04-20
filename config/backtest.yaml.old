@@ -1,0 +1,10 @@
+project:
+  name: trading_system
+
+paths:
+  data_root: data/
+  logs_root: logs/
+
+run:
+  mode: backtest
+

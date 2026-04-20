@@ -1,0 +1,149 @@
+[4.0K]  .
+├── [4.0K]  business_case
+│   └── [  73]  bc_01.md
+├── [4.0K]  config
+│   ├── [ 276]  backtest.yaml
+│   ├── [ 956]  backtest.yaml.long
+│   ├── [ 102]  backtest.yaml.old
+│   ├── [ 171]  base.yaml
+│   ├── [ 167]  live.yaml
+│   ├── [   0]  paper.jaml
+│   ├── [ 126]  settings.yaml
+│   └── [ 341]  strategies.yaml
+├── [ 328]  pyproject.toml
+├── [4.0K]  tests
+│   ├── [4.0K]  __pycache__
+│   │   ├── [3.1K]  test_config.cpython-312-pytest-9.0.2.pyc
+│   │   ├── [3.7K]  test_execution.cpython-312-pytest-9.0.2.pyc
+│   │   ├── [7.7K]  test_logging.cpython-312-pytest-9.0.2.pyc
+│   │   ├── [8.1K]  test_market_data.cpython-312-pytest-9.0.2.pyc
+│   │   ├── [2.9K]  test_pipeline.cpython-312-pytest-9.0.2.pyc
+│   │   ├── [1.9K]  test_portfolio.cpython-312-pytest-9.0.2.pyc
+│   │   ├── [ 11K]  test_signals.cpython-312-pytest-9.0.2.pyc
+│   │   ├── [8.9K]  test_signas.cpython-312-pytest-9.0.2.pyc
+│   │   └── [9.3K]  test_types.cpython-312-pytest-9.0.2.pyc
+│   ├── [1.0K]  test_config.py
+│   ├── [ 808]  test_execution.py
+│   ├── [1.9K]  test_logging.py
+│   ├── [2.9K]  test_market_data.py
+│   ├── [1017]  test_pipeline.py
+│   ├── [ 505]  test_portfolio.py
+│   ├── [2.7K]  test_signals.py
+│   └── [1.1K]  test_types.py
+├── [4.0K]  trading_system
+│   ├── [4.0K]  backtest
+│   │   ├── [3.5K]  engine.py
+│   │   ├── [   0]  __init__.py
+│   │   ├── [   0]  metrics.py
+│   │   └── [4.0K]  __pycache__
+│   │       ├── [4.4K]  engine.cpython-312.pyc
+│   │       └── [ 156]  __init__.cpython-312.pyc
+│   ├── [4.0K]  core
+│   │   ├── [7.6K]  config.py
+│   │   ├── [   0]  exceptions.py
+│   │   ├── [   0]  __init__.py
+│   │   ├── [3.8K]  logging.py
+│   │   ├── [4.0K]  __pycache__
+│   │   │   ├── [9.2K]  config.cpython-312.pyc
+│   │   │   ├── [ 152]  __init__.cpython-312.pyc
+│   │   │   ├── [4.7K]  logging.cpython-312.pyc
+│   │   │   └── [4.6K]  types.cpython-312.pyc
+│   │   └── [3.8K]  types.py
+│   ├── [4.0K]  data
+│   │   ├── [4.0K]  cleaning
+│   │   │   ├── [   0]  __init__.py
+│   │   │   ├── [4.0K]  __pycache__
+│   │   │   │   ├── [ 161]  __init__.cpython-312.pyc
+│   │   │   │   └── [7.1K]  sanitize.cpython-312.pyc
+│   │   │   └── [6.1K]  sanitize.py
+│   │   ├── [4.0K]  datasets
+│   │   │   ├── [4.0K]  clean
+│   │   │   │   └── [4.0K]  yahoo
+│   │   │   │       ├── [ 22K]  AAPL_1h.parquet
+│   │   │   │       └── [ 22K]  MSFT_1h.parquet
+│   │   │   └── [4.0K]  raw
+│   │   │       └── [4.0K]  yahoo
+│   │   │           ├── [ 22K]  AAPL_1h.parquet
+│   │   │           └── [ 22K]  MSFT_1h.parquet
+│   │   ├── [4.0K]  ingestion
+│   │   │   ├── [ 914]  base_source.py
+│   │   │   ├── [   0]  binance.py
+│   │   │   ├── [ 489]  ibkr.py
+│   │   │   ├── [   0]  __init__.py
+│   │   │   ├── [4.0K]  __pycache__
+│   │   │   │   ├── [1.4K]  base_source.cpython-312.pyc
+│   │   │   │   ├── [ 909]  ibkr.cpython-312.pyc
+│   │   │   │   ├── [ 162]  __init__.cpython-312.pyc
+│   │   │   │   └── [2.9K]  yahoo.cpython-312.pyc
+│   │   │   └── [2.2K]  yahoo.py
+│   │   └── [4.0K]  storage
+│   │       ├── [   0]  duckdb_manager.py
+│   │       └── [4.0K]  queries
+│   │           ├── [   0]  bars_1h.sql
+│   │           ├── [   0]  bars_4h.sql
+│   │           └── [   0]  trades.sql
+│   ├── [4.0K]  docs
+│   │   ├── [   0]  architecture.log
+│   │   ├── [   0]  research_notes.log
+│   │   └── [   0]  workflow.log
+│   ├── [4.0K]  execution
+│   │   ├── [   0]  alpaca.py
+│   │   ├── [   0]  broker_base.py
+│   │   ├── [2.6K]  execution_base.py
+│   │   ├── [   0]  ibkr.py
+│   │   ├── [   0]  __init__.py
+│   │   └── [4.0K]  __pycache__
+│   │       ├── [3.1K]  execution_base.cpython-312.pyc
+│   │       └── [ 157]  __init__.cpython-312.pyc
+│   ├── [4.0K]  logs
+│   │   ├── [   0]  data.log
+│   │   ├── [   0]  system.log
+│   │   └── [   0]  trading.log
+│   ├── [ 166]  main.py
+│   ├── [4.0K]  market_data
+│   │   ├── [   0]  __init__.py
+│   │   ├── [6.7K]  market_data.py
+│   │   └── [4.0K]  __pycache__
+│   │       ├── [ 159]  __init__.cpython-312.pyc
+│   │       └── [8.4K]  market_data.cpython-312.pyc
+│   ├── [4.0K]  notebooks
+│   │   ├── [   0]  01_data_validation.ipynb
+│   │   ├── [   0]  02_signal_research.ipynb
+│   │   └── [   0]  03_strategy_analysis.ipynb
+│   ├── [4.0K]  portfolio
+│   │   ├── [   0]  __init__.py
+│   │   ├── [3.0K]  portfolio.py
+│   │   └── [4.0K]  __pycache__
+│   │       ├── [ 157]  __init__.cpython-312.pyc
+│   │       └── [4.0K]  portfolio.cpython-312.pyc
+│   ├── [ 149]  README.md
+│   ├── [  28]  requirements.txt
+│   ├── [4.0K]  risk
+│   │   ├── [   0]  __init__.py
+│   │   └── [   0]  trade.py
+│   ├── [4.0K]  scripts
+│   │   ├── [2.3K]  ingest_data.py
+│   │   ├── [6.7K]  run_backtest.py
+│   │   └── [   0]  run_live.py
+│   └── [4.0K]  signals
+│       ├── [1.1K]  engine.py
+│       ├── [ 238]  __init__.py
+│       ├── [ 819]  momentum.py
+│       ├── [4.0K]  __pycache__
+│       │   ├── [1.5K]  engine.cpython-312.pyc
+│       │   ├── [ 373]  __init__.cpython-312.pyc
+│       │   ├── [1.3K]  momentum.cpython-312.pyc
+│       │   ├── [3.0K]  registry.cpython-312.pyc
+│       │   ├── [1.6K]  trend.cpython-312.pyc
+│       │   └── [2.5K]  volatility.cpython-312.pyc
+│       ├── [2.1K]  registry.py
+│       ├── [1.1K]  trend.py
+│       └── [1.6K]  volatility.py
+├── [4.0K]  trading_system.egg-info
+│   ├── [   1]  dependency_links.txt
+│   ├── [  58]  PKG-INFO
+│   ├── [1.3K]  SOURCES.txt
+│   └── [  15]  top_level.txt
+└── [   0]  tree.txt
+
+36 directories, 111 files

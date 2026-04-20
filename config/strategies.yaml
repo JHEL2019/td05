@@ -1,0 +1,18 @@
+basic_trend_strategy:
+  assets:
+    - AAPL
+    - MSFT
+  timeframe: "1h"
+  signals:
+    - name: moving_average_trend
+      params:
+        fast: 20
+        slow: 50
+    - name: momentum_breakout
+      params:
+        window: 30
+  entry_threshold: 0.5
+  exit_threshold: -0.5
+  weights:
+    moving_average_trend: 0.6
+    momentum_breakout: 0.4

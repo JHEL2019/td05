@@ -1,0 +1,14 @@
+project: 
+  name: td05
+
+paths: 
+  data_root: trading_system/data/datasets
+  logs_root: trading_system/logs
+
+run:
+  mode: live
+
+logging:
+  level: INFO
+  console: true
+

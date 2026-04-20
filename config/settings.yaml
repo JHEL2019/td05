@@ -1,0 +1,9 @@
+environment: development
+
+database:
+  type: parquet
+  path: data/
+
+risk:
+  max_position_size: 0.02
+  max_portfolio_risk: 0.10

@@ -1,0 +1,74 @@
+project:
+  name: td05 
+
+paths:
+  data_root: trading_systems/data/datasets
+  logs_root: trading_systems/logs
+
+run:
+  mode: backtest
+
+logging:
+  level: INFO
+  console: false
+
+backtest:
+  start_date: "2020-01-01"
+  end_date: "2023-01-01"
+  initial_capital: 100000
+  commission: 0.001
+
+assets:
+  - AAPL
+  - MSFT
+  - MTCUSDT
+
+timeframe: "1h"
+
+signals:
+
+  trend:
+    function: moving_average_trend
+    params:
+      fast: 20
+      slow: 50
+
+  momentum:
+    function: momentum_brakout
+    params:
+      window: 30
+
+  volatility:
+    function: volatility_regime
+    params:
+      window: 20
+  
+  atr:
+    function: atr
+    params:
+      window: 14
+
+
+strategy:
+
+    name: basic_trend_strategy
+
+    signal_weights:
+      trend: 0.5
+      momentum: 0.3
+      volatility: 0.2
+
+    entry_threshold: 0.5
+    exit_threshold: -0.5
+
+risk:
+
+    position_sizing: fixed_faction
+
+    risk_per_trade: 0.01
+
+    max_positions: 5
+
+    stop_loss_atr: 2.0
+
+    take_profit_atr: 3.0

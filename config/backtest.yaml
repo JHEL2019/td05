@@ -1,0 +1,19 @@
+project:
+  name: td05
+
+paths:
+  data_root: trading_system/data/datasets
+  logs_root: trading_system/logs
+
+run:
+  mode: backtest
+
+logging:
+  level: INFO
+  console: false
+
+backtest:
+  start_date: "2020-01-01"
+  end_date: "2023-01-01"
+  initial_capital: 10000
+  comission: 0.001
